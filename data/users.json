@@ -1,0 +1,30 @@
+{
+  "admin": {
+    "name": "Administrator",
+    "role": "admin",
+    "salt": "30047f282559f4e1734f354b789a2d7c",
+    "hash": "c54f6c69c3ee68550a2e85c8f849fb8b157cb73ac8039818fd4143f1334f5001",
+    "created": "2026-12-15 18:48"
+  },
+  "teacher": {
+    "name": "Demo Teacher",
+    "role": "teacher",
+    "salt": "9f53924fae945ca9b3dfa79e720ef681",
+    "hash": "2121172d41a672d8b5455ecc5575d8477c3c122bd763c6f708075d95b30dcc05",
+    "created": "2026-12-15 18:48"
+  },
+  "milan": {
+    "name": "Milan Jana",
+    "role": "teacher",
+    "salt": "1080724077fadd4994cb42a977437995",
+    "hash": "e2a0b5c8c20c69e03de40ae6c26df9539b73a899de597ece3ca8ba3072820338",
+    "created": "2026-12-15 18:48"
+  },
+  "raju": {
+    "name": "Raju Barman",
+    "role": "teacher",
+    "salt": "7330cc8f02ba60719bb9d66c501c86e0",
+    "hash": "06e167e6e6ccf735943f04b2ec84caeed9f1af2b1d372161c28abf3a50aa19f0",
+    "created": "2026-12-15 20:39"
+  }
+}
